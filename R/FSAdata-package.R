@@ -33,15 +33,8 @@
 #'  
 #' Additional fisheries-related data sets are in the \pkg{FSA} and \pkg{fishmethods} packages.
 #' 
-#' @docType package
-#' 
-#' @name FSAdata
-#' @aliases FSAdata-package
+#' @keywords internal
+"_PACKAGE"
 #' 
 #' @export
-FSAdataTopics <- c("Length Expansion","Length Conversion",
-                   "Age Comparison","Age-Length Key","Back-Calculation",
-                   "Weight-Length","Length Frequency","Size Structure",
-                   "Capture-Recapture","Depletion","Removal",
-                   "Mortality","Growth","Recruitment","Maturity",
-                   "Other")
+NULL
