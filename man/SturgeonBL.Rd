@@ -5,7 +5,7 @@
 \alias{SturgeonBL}
 \title{Summarized multiple mark-recapture data for Lake Sturgeon.}
 \format{
-A data frame with 6 observations on the following 4 variables:
+A data frame with 24 observations on the following 4 variables:
 \describe{
   \item{t}{Sample number} 
   \item{caught}{Total number of fish caught in the sample}

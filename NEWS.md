@@ -1,7 +1,10 @@
 # FSAdata 0.4.1.9000
 * Renamed `FSAdata.R` to `FSAdata-package.R`. Removed `FSADataTopics` object. Fixed `\alias` problem (corrected in last version, but seemed not to work anymore) by using the `"_PACKAGE"` sentinel in `FSAdata.R`.
 * Adjusted use of `save()` in `aaaConvertCSV2RDATA.R` so as not to "serialize" the data, which allows compatability with R <v3.5.0.
-* `BassFL`: Fixed error with Largemouth Bass Ochlockonee 2022 data. Fixes [#21](https://github.com/fishR-Core-Team/FSAdata/issues/21). THanks to @alekssad83.
+* `BassFL`: Fixed error with Largemouth Bass Ochlockonee 2022 data. This addresses [#21](https://github.com/fishR-Core-Team/FSAdata/issues/21). THanks to @alekssad83.
+* `SturgeonBL`: Fixed documentation error re: size of data.frame. This addresses [#22](https://github.com/fishR-Core-Team/FSAdata/issues/22).
+* `WhitefishLS`: Fixed documentation error re: size of data.frame. This addresses [#22](https://github.com/fishR-Core-Team/FSAdata/issues/22).
+* `YPerchCB1`: Fixed documentation error re: size of data.frame. This addresses [#22](https://github.com/fishR-Core-Team/FSAdata/issues/22).
 
 # FSAdata 0.4.1
 * Fixed FSAdata-package `\alias` problem using the "manual approach" (i.e., adding a specific `@aliases FSAdata-package` line to `FSAdata.R`) suggested in an e-mail from Kurt Hornik on 19-Aug-2023.

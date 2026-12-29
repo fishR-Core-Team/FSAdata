@@ -6,7 +6,7 @@
 #' 
 #' @docType data
 #' 
-#' @format A data frame with 39 observations on the following 5 variables.
+#' @format A data frame with 10 observations (catch-at-age) on the following 17 variables (years of capture).
 #'  \describe{
 #'    \item{age}{Age in that capture year (1973-1988).}
 #'    \item{year73}{Number of fish at each age in capture year 1973.}

@@ -6,7 +6,7 @@
 #' 
 #' @docType data
 #' 
-#' @format A data frame with 12 observations on the following 4 variables:
+#' @format A data frame with 73 observations on the following 4 variables:
 #'  \describe{
 #'    \item{year}{Year of catch.}
 #'    \item{state}{State of catch (\code{MI}, \code{MN}, or \code{WI}).}
